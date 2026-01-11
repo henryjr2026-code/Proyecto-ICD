@@ -1,0 +1,24 @@
+{
+  "id": 8,
+  "domicilio": false,
+  "transferencia": true,
+  "ubicación":1,
+  "producto": [
+    {"nombre": "aceite", "precio":940 },
+    {"nombre": "perritos", "precio": 400},
+    {"nombre": "arroz", "precio": 290},
+    {"nombre": "frijoles", "precio": 390},
+    {"nombre": "puré", "precio":360 },
+    {"nombre": "lata_refresco", "precio":220 },
+    {"nombre": "espagueti", "precio": 300},
+    {"nombre": "papas_prefritas", "precio":1550 },
+    {"nombre": "coditos","precio": 310},
+    {"nombre": "leche", "precio": 800},
+    {"nombre": "hígado_pollo", "precio":385},
+    {"nombre": "cartón_huevo", "precio":3100}
+
+
+
+  ]
+
+ }
